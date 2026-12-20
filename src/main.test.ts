@@ -656,13 +656,13 @@ describe("supportsElkLayout", () => {
 // --- renderError ---------------------------------------------------------------
 
 describe("renderError", () => {
-  it("stringifies non-Error values and names Better Mermaid", () => {
+  it("stringifies non-Error values and names Awesome Mermaid", () => {
     const el = document.createElement("div");
     renderError(el, "mermaid", "plain string failure", "graph TD");
 
     const message = el.querySelector(".abm-error-message");
     expect((message as HTMLElement).textContent).toBe("plain string failure");
-    expect(el.querySelector(".abm-error-title")?.textContent).toContain("Better Mermaid");
+    expect(el.querySelector(".abm-error-title")?.textContent).toContain("Awesome Mermaid");
   });
 });
 

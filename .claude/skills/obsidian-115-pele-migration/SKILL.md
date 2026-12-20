@@ -7,7 +7,7 @@ description: >
   Use when adapting this plugin for Obsidian 1.15+, where Pele replaces the
   bundled Mermaid engine and the Pele/System modes diverge or collapse.
 metadata:
-  author: auto-beautiful-mermaid
+  author: awesome-mermaid
   version: "1.0"
 ---
 

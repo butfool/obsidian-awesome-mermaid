@@ -4,9 +4,9 @@ description: >
   本项目已确认 bug 的取证档案库与排查手册。用户报告本插件功能异常(渲染失败、
   切换失效、lint/CI 问题)时,先来这里查已知模式,新确认的 bug 处理完后按
   格式追加。Use when the user reports any plugin malfunction, rendering
-  failure, toggle problem, or lint/CI issue in auto-beautiful-mermaid.
+  failure, toggle problem, or lint/CI issue in awesome-mermaid.
 metadata:
-  author: auto-beautiful-mermaid
+  author: awesome-mermaid
   version: "1.1"
 ---
 

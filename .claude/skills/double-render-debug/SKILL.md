@@ -2,7 +2,7 @@
 name: double-render-debug
 description: Diagnose and fix duplicate mermaid diagrams in this plugin. Use when the user reports seeing two diagrams where one is expected.
 metadata:
-  author: auto-beautiful-mermaid
+  author: awesome-mermaid
   version: "1.0"
 ---
 

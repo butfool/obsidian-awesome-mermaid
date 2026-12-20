@@ -1,4 +1,4 @@
-# Better Mermaid
+# Awesome Mermaid
 
 English | [中文](README_CN.md)
 
@@ -27,7 +27,7 @@ Your choice is remembered for the session, keyed by the fence source. **Source**
 
 ## Settings sections
 
-Settings are grouped into three sections under **Settings → Community Plugins → Better Mermaid**:
+Settings are grouped into three sections under **Settings → Community Plugins → Awesome Mermaid**:
 
 | Section | Settings |
 | --- | --- |
@@ -37,7 +37,7 @@ Settings are grouped into three sections under **Settings → Community Plugins 
 
 ## Choosing a default renderer
 
-**Settings → Better Mermaid → Rendering → Default renderer.** New blocks start in the chosen renderer; the toolbar still overrides it per block. Changing the setting clears per-block choices and re-renders open views immediately. The default is **System**.
+**Settings → Awesome Mermaid → Rendering → Default renderer.** New blocks start in the chosen renderer; the toolbar still overrides it per block. Changing the setting clears per-block choices and re-renders open views immediately. The default is **System**.
 
 When the preferred renderer does not support a type, the plugin chooses System if available, then another supported renderer, including Mermaid.js when its diagram type is supported.
 
@@ -53,7 +53,7 @@ System and Pele work without a network connection. Mermaid.js needs the configur
 
 ## Sizing tall diagrams
 
-**Settings → Better Mermaid → Sizing → Max diagram height** caps how tall an inline diagram gets, in pixels; `0` keeps it unlimited. When the diagram exceeds the cap, dragging with the left button pans it (a grab cursor appears once it overflows); the wheel keeps scrolling the note — the diagram never swallows it. The open-in-new-window button still gives you the full pan/zoom viewer.
+**Settings → Awesome Mermaid → Sizing → Max diagram height** caps how tall an inline diagram gets, in pixels; `0` keeps it unlimited. When the diagram exceeds the cap, dragging with the left button pans it (a grab cursor appears once it overflows); the wheel keeps scrolling the note — the diagram never swallows it. The open-in-new-window button still gives you the full pan/zoom viewer.
 
 **Sizing → Default zoom** picks how a diagram fills that space, and the toolbar button cycles the same two modes per block:
 
@@ -66,7 +66,7 @@ System and Pele work without a network connection. Mermaid.js needs the configur
 
 ## Borders
 
-**Settings → Better Mermaid → Appearance → Border** frames every diagram with a border treatment; it applies to all blocks at once and repaints open views without re-rendering:
+**Settings → Awesome Mermaid → Appearance → Border** frames every diagram with a border treatment; it applies to all blocks at once and repaints open views without re-rendering:
 
 | Style | Look |
 | --- | --- |
@@ -138,17 +138,15 @@ System (Pele) follows the installed host's capabilities. Mermaid.js supports the
 
 ## Installation
 
-### Community Plugin Store (recommended)
+### Manual (recommended until it is listed in the store)
 
-1. Open Obsidian Settings → Community Plugins → Browse
-2. Search for **Better Mermaid**
-3. Click Install, then Enable
+1. Download `main.js`, `manifest.json`, `styles.css` from the [releases page](https://github.com/butfool/obsidian-awesome-mermaid/releases)
+2. Copy them to `<vault>/.obsidian/plugins/awesome-mermaid/`
+3. Reload Obsidian and enable **Awesome Mermaid** in Settings → Community Plugins
 
-### Manual
+### Community Plugin Store
 
-1. Download `main.js`, `manifest.json`, `styles.css` from the [latest release](https://github.com/rxdxxxx/obsidian-auto-beautiful-mermaid/releases/latest)
-2. Copy them to `<vault>/.obsidian/plugins/better-mermaid/`
-3. Reload Obsidian and enable the plugin in Settings → Community Plugins
+After the plugin is listed, open Obsidian Settings → Community Plugins → Browse, search for **Awesome Mermaid**, and click Install.
 
 ## Compatibility
 

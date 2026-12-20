@@ -2,7 +2,7 @@
 name: deploy-and-verify
 description: Build, test, deploy to vault, and verify the plugin. Use whenever a code or CSS change is ready to ship.
 metadata:
-  author: auto-beautiful-mermaid
+  author: awesome-mermaid
   version: "1.0"
 ---
 
@@ -17,7 +17,7 @@ Build → test → structural checks → deploy to vault → remind user to relo
 1. **Build and test**
 
    ```bash
-   cd /Users/dinghongyubj/Documents/GitHub/auto-beautiful-mermaid
+   cd /Users/butcool/Code/Projects/ObsidianPlugins/obsidian-awesome-mermaid
    npm run build
    npx vitest run
    ```
@@ -41,7 +41,7 @@ Build → test → structural checks → deploy to vault → remind user to relo
 3. **Deploy to vault**
 
    ```bash
-   VAULT=~/Documents/obsidian-notes/.obsidian/plugins/auto-beautiful-mermaid
+   VAULT=~/Documents/obsidian-notes/.obsidian/plugins/awesome-mermaid
    cp main.js styles.css "$VAULT/"
    shasum main.js "$VAULT/main.js"
    ```
@@ -52,7 +52,7 @@ Build → test → structural checks → deploy to vault → remind user to relo
 
    `obsidian reload` does NOT reload plugin JS. The user must:
 
-   > Settings → Community Plugins → Auto Beautiful Mermaid → **Disable → Enable**
+   > Settings → Community Plugins → Awesome Mermaid → **Disable → Enable**
 
 5. **Commit**
 
@@ -68,7 +68,7 @@ Build → test → structural checks → deploy to vault → remind user to relo
 
 ## Public release
 
-After the tagged GitHub release workflow succeeds, verify the published assets. Open the [Obsidian plugin dashboard](https://community.obsidian.md/account/plugins/auto-beautiful-mermaid) with the maintainer account. Under **Reviews**, select **Check for new releases**. Once the scan is queued, select **Back to dashboard**, match the version and commit to the GitHub release, and report the review status and warnings for that version.
+After the tagged GitHub release workflow succeeds, verify the published assets. Open the [Obsidian plugin dashboard](https://community.obsidian.md/account/plugins/awesome-mermaid) with the maintainer account. Under **Reviews**, select **Check for new releases**. Once the scan is queued, select **Back to dashboard**, match the version and commit to the GitHub release, and report the review status and warnings for that version.
 
 **Output**
 

@@ -897,7 +897,7 @@ function addCopyButton(
         window.setTimeout(() => show(null), 1200);
       },
       (error: unknown) => {
-        console.error(`[Better Mermaid] ${label} failed`, error);
+        console.error(`[Awesome Mermaid] ${label} failed`, error);
         show("error");
         window.setTimeout(() => show(null), 1600);
       },
@@ -1104,7 +1104,7 @@ export function renderError(
   const box = el.createDiv({ cls: "abm-error" });
   box.createDiv({
     cls: "abm-error-title",
-    text: `Better Mermaid — ${engine} failed to render this diagram`,
+    text: `Awesome Mermaid — ${engine} failed to render this diagram`,
   });
   box.createDiv({ cls: "abm-error-message", text: message });
 

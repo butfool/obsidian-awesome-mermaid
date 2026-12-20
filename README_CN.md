@@ -1,4 +1,4 @@
-# Better Mermaid
+# Awesome Mermaid
 
 [English](README.md) | 中文
 
@@ -27,7 +27,7 @@
 
 ## 设置分节
 
-设置项在 **设置 → 第三方插件 → Better Mermaid** 下分为三节：
+设置项在 **设置 → 第三方插件 → Awesome Mermaid** 下分为三节：
 
 | 分节 | 设置项 |
 | --- | --- |
@@ -37,7 +37,7 @@
 
 ## 选择默认渲染器
 
-**设置 → Better Mermaid → Rendering → 默认渲染器。** 新建的块以所选渲染器开局，工具栏仍可逐块覆盖。修改设置会清空逐块选择并立即重绘已打开的视图。默认是 **System**。
+**设置 → Awesome Mermaid → Rendering → 默认渲染器。** 新建的块以所选渲染器开局，工具栏仍可逐块覆盖。修改设置会清空逐块选择并立即重绘已打开的视图。默认是 **System**。
 
 所选引擎不支持该类型时，优先使用支持它的 System，再选其他可用引擎；Mermaid.js 支持该类型时也会作为可选项。
 
@@ -53,7 +53,7 @@ System 与 Pele 无需联网；Mermaid.js 需要能访问所配置的 CDN 或自
 
 ## 限制图的高度
 
-**设置 → Better Mermaid → Sizing → 最大图表高度** 限制笔记内每张图的最大高度，单位为像素；填 `0` 表示不限制。超过上限时按住左键拖动即可平移（内容溢出后才显示抓手光标）；滚轮始终滚动笔记本身，不会被图拦截。需要整图的缩放视图时，仍可点工具栏的放大按钮在独立窗口中查看。
+**设置 → Awesome Mermaid → Sizing → 最大图表高度** 限制笔记内每张图的最大高度，单位为像素；填 `0` 表示不限制。超过上限时按住左键拖动即可平移（内容溢出后才显示抓手光标）；滚轮始终滚动笔记本身，不会被图拦截。需要整图的缩放视图时，仍可点工具栏的放大按钮在独立窗口中查看。
 
 **Sizing → 默认缩放** 决定图如何填充这块空间，工具栏上的按钮可以逐块循环切换同样的两种模式：
 
@@ -66,7 +66,7 @@ System 与 Pele 无需联网；Mermaid.js 需要能访问所配置的 CDN 或自
 
 ## 边框
 
-**设置 → Better Mermaid → Appearance → 边框** 给每张图套上一种边框样式；改动对所有块立即生效，已打开的视图原地重绘，不重新渲染图表：
+**设置 → Awesome Mermaid → Appearance → 边框** 给每张图套上一种边框样式；改动对所有块立即生效，已打开的视图原地重绘，不重新渲染图表：
 
 | 样式 | 效果 |
 | --- | --- |
@@ -138,17 +138,15 @@ System (Pele) 按宿主能力显示；Mermaid.js 支持的类型范围取决于�
 
 ## 安装
 
-### 社区插件商店（推荐）
+### 手动安装（上架前推荐）
 
-1. 打开 Obsidian 设置 → 第三方插件 → 浏览
-2. 搜索 **Better Mermaid**
-3. 点击安装，然后启用
+1. 从 [Releases 页面](https://github.com/butfool/obsidian-awesome-mermaid/releases) 下载 `main.js`、`manifest.json`、`styles.css`
+2. 复制到 `<vault>/.obsidian/plugins/awesome-mermaid/`
+3. 重新加载 Obsidian，在设置 → 第三方插件中启用 **Awesome Mermaid**
 
-### 手动安装
+### 社区插件商店
 
-1. 从 [最新 Release](https://github.com/rxdxxxx/obsidian-auto-beautiful-mermaid/releases/latest) 下载 `main.js`、`manifest.json`、`styles.css`
-2. 复制到 `<vault>/.obsidian/plugins/better-mermaid/`
-3. 重新加载 Obsidian，在设置 → 第三方插件中启用
+上架后，打开 Obsidian 设置 → 第三方插件 → 浏览，搜索 **Awesome Mermaid**，点击安装即可。
 
 ## 兼容性
 

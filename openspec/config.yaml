@@ -1,9 +1,9 @@
 schema: spec-driven
 
 context: |
-  Project: auto-beautiful-mermaid — an Obsidian plugin (id `auto-beautiful-mermaid`).
+  Project: awesome-mermaid — an Obsidian plugin (id `awesome-mermaid`).
   Tech stack: TypeScript, esbuild bundle to main.js, vitest unit tests (jsdom),
-  CodeMirror 6 for Live Preview, beautiful-mermaid npm package for rendering.
+  CodeMirror 6 for Live Preview, renderers: Obsidian System, pele npm package, and Mermaid.js loaded from the CDN.
   Entry point: src/main.ts. Tests in src/main.test.ts with an obsidian mock in
   test/mocks/obsidian.ts (tests call render methods directly, not via Obsidian).
 

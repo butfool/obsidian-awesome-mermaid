@@ -97,4 +97,4 @@ jobs:
         env:
           RELEASE_TAG: ${{ steps.tag.outputs.tag }}
         run: |
-          printf 'Open the [Obsidian plugin dashboard](https://community.obsidian.md/account/plugins/better-mermaid), select **Check for new releases** under **Reviews**, and verify the review for version **%s**.\n' "$RELEASE_TAG" >> "$GITHUB_STEP_SUMMARY"
+          printf 'Open the [Obsidian plugin dashboard](https://community.obsidian.md/account/plugins/awesome-mermaid), select **Check for new releases** under **Reviews**, and verify the review for version **%s**.\n' "$RELEASE_TAG" >> "$GITHUB_STEP_SUMMARY"

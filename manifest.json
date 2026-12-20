@@ -1,6 +1,6 @@
 {
-  "id": "better-mermaid",
-  "name": "Better Mermaid",
+  "id": "awesome-mermaid",
+  "name": "Awesome Mermaid",
   "version": "1.4.0",
   "minAppVersion": "1.4.0",
   "description": "Render mermaid diagrams with a configurable Mermaid.js version from the CDN, System, and Pele. Compare layouts or open a diagram to pan and zoom.",
